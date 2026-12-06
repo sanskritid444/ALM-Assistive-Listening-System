@@ -1,0 +1,521 @@
+YAMNet Timestamped Sound Detection
+==================================================
+Audio: environment_test.wav
+Duration: 20.8 seconds
+Processing time: 3.879 seconds
+
+[0.0s - 0.96s]
+  Speech: 93.76%
+  Inside, small room: 2.42%
+  Narration, monologue: 1.32%
+  Conversation: 0.62%
+  Child speech, kid speaking: 0.54%
+  Clicking: 0.49%
+  Silence: 0.24%
+  Inside, large room or hall: 0.17%
+  Speech synthesizer: 0.17%
+  Tick: 0.11%
+
+[0.48s - 1.44s]
+  Speech: 99.75%
+  Narration, monologue: 1.80%
+  Inside, small room: 1.60%
+  Inside, large room or hall: 0.05%
+  Conversation: 0.05%
+  Speech synthesizer: 0.01%
+  Musical instrument: 0.01%
+  Guitar: 0.01%
+  Plucked string instrument: 0.01%
+  Child speech, kid speaking: 0.00%
+
+[0.96s - 1.92s]
+  Speech: 99.95%
+  Inside, small room: 2.79%
+  Narration, monologue: 1.35%
+  Inside, large room or hall: 0.02%
+  Conversation: 0.02%
+  Musical instrument: 0.00%
+  Speech synthesizer: 0.00%
+  Silence: 0.00%
+  Child speech, kid speaking: 0.00%
+  Radio: 0.00%
+
+[1.44s - 2.4s]
+  Mechanical fan: 27.85%
+  Tick: 17.54%
+  Inside, small room: 17.10%
+  Mechanisms: 17.01%
+  Squish: 15.96%
+  Mouse: 13.55%
+  Clock: 13.17%
+  Tick-tock: 12.76%
+  Camera: 11.69%
+  Silence: 9.96%
+
+[1.92s - 2.88s]
+  Inside, small room: 46.52%
+  Rodents, rats, mice: 7.41%
+  Squish: 5.27%
+  Scissors: 5.18%
+  Patter: 4.48%
+  Animal: 3.93%
+  Mouse: 3.67%
+  Mechanisms: 3.62%
+  Tick: 3.39%
+  Tick-tock: 2.93%
+
+[2.4s - 3.36s]
+  Speech: 92.97%
+  Child speech, kid speaking: 10.96%
+  Inside, small room: 8.73%
+  Conversation: 0.42%
+  Inside, large room or hall: 0.20%
+  Narration, monologue: 0.16%
+  Babbling: 0.05%
+  Laughter: 0.04%
+  Crying, sobbing: 0.04%
+  Child singing: 0.04%
+
+[2.88s - 3.84s]
+  Speech: 92.89%
+  Child speech, kid speaking: 8.53%
+  Inside, small room: 3.51%
+  Conversation: 1.59%
+  Narration, monologue: 1.47%
+  Inside, large room or hall: 0.21%
+  Child singing: 0.21%
+  Singing: 0.15%
+  Writing: 0.12%
+  Hands: 0.10%
+
+[3.36s - 4.32s]
+  Speech: 82.97%
+  Child speech, kid speaking: 14.15%
+  Inside, small room: 3.66%
+  Child singing: 0.31%
+  Narration, monologue: 0.22%
+  Conversation: 0.19%
+  Singing: 0.18%
+  Inside, large room or hall: 0.08%
+  Music: 0.07%
+  Hands: 0.05%
+
+[3.84s - 4.8s]
+  Speech: 52.35%
+  Child speech, kid speaking: 11.26%
+  Inside, small room: 3.62%
+  Child singing: 0.64%
+  Music: 0.63%
+  Inside, large room or hall: 0.34%
+  Singing: 0.30%
+  Hands: 0.23%
+  Conversation: 0.19%
+  Laughter: 0.16%
+
+[4.32s - 5.28s]
+  Speech: 99.14%
+  Child speech, kid speaking: 14.59%
+  Inside, small room: 6.42%
+  Conversation: 0.65%
+  Narration, monologue: 0.42%
+  Inside, large room or hall: 0.26%
+  Television: 0.05%
+  Child singing: 0.04%
+  Music: 0.02%
+  Singing: 0.02%
+
+[4.8s - 5.76s]
+  Speech: 99.30%
+  Inside, small room: 3.27%
+  Narration, monologue: 0.74%
+  Child speech, kid speaking: 0.25%
+  Conversation: 0.24%
+  Inside, large room or hall: 0.21%
+  Telephone: 0.03%
+  Television: 0.03%
+  Alarm: 0.01%
+  Radio: 0.01%
+
+[5.28s - 6.24s]
+  Speech: 98.48%
+  Inside, small room: 2.17%
+  Telephone: 0.20%
+  Alarm: 0.18%
+  Radio: 0.17%
+  Narration, monologue: 0.11%
+  Inside, large room or hall: 0.09%
+  Mechanisms: 0.06%
+  Outside, rural or natural: 0.03%
+  Television: 0.03%
+
+[5.76s - 6.72s]
+  Speech: 68.78%
+  Alarm clock: 2.60%
+  Inside, small room: 2.43%
+  Alarm: 0.88%
+  Telephone: 0.81%
+  Inside, large room or hall: 0.27%
+  Buzzer: 0.24%
+  Telephone bell ringing: 0.21%
+  Jingle bell: 0.21%
+  Child speech, kid speaking: 0.20%
+
+[6.24s - 7.2s]
+  Speech: 77.26%
+  Inside, small room: 2.66%
+  Outside, rural or natural: 0.55%
+  Outside, urban or manmade: 0.51%
+  Child speech, kid speaking: 0.48%
+  Jingle, tinkle: 0.45%
+  Music: 0.45%
+  Telephone: 0.40%
+  Alarm: 0.36%
+  Inside, large room or hall: 0.36%
+
+[6.72s - 7.68s]
+  Speech: 85.87%
+  Telephone: 1.83%
+  Inside, small room: 1.76%
+  Alarm: 0.74%
+  Radio: 0.32%
+  Vehicle: 0.21%
+  Telephone bell ringing: 0.18%
+  Outside, rural or natural: 0.18%
+  Narration, monologue: 0.17%
+  Inside, large room or hall: 0.12%
+
+[7.2s - 8.16s]
+  Speech: 80.23%
+  Inside, small room: 1.27%
+  Narration, monologue: 1.01%
+  Outside, rural or natural: 0.59%
+  Bell: 0.56%
+  Music: 0.41%
+  Outside, urban or manmade: 0.40%
+  Inside, large room or hall: 0.32%
+  Radio: 0.30%
+  Musical instrument: 0.20%
+
+[7.68s - 8.64s]
+  Speech: 94.95%
+  Inside, small room: 5.53%
+  Telephone: 1.60%
+  Radio: 0.70%
+  Alarm: 0.68%
+  Television: 0.28%
+  Inside, large room or hall: 0.23%
+  Child speech, kid speaking: 0.23%
+  Beep, bleep: 0.18%
+  Narration, monologue: 0.10%
+
+[8.16s - 9.12s]
+  Speech: 57.28%
+  Inside, small room: 5.95%
+  Telephone: 3.51%
+  Alarm clock: 2.47%
+  Alarm: 2.38%
+  Beep, bleep: 0.58%
+  Radio: 0.52%
+  Outside, rural or natural: 0.50%
+  Mechanisms: 0.49%
+  Inside, large room or hall: 0.44%
+
+[8.64s - 9.6s]
+  Speech: 96.79%
+  Inside, small room: 1.75%
+  Narration, monologue: 1.18%
+  Inside, large room or hall: 0.58%
+  Outside, rural or natural: 0.32%
+  Child speech, kid speaking: 0.32%
+  Conversation: 0.30%
+  Bird: 0.29%
+  Outside, urban or manmade: 0.18%
+  Animal: 0.16%
+
+[9.12s - 10.08s]
+  Speech: 99.66%
+  Narration, monologue: 0.70%
+  Inside, small room: 0.51%
+  Inside, large room or hall: 0.03%
+  Speech synthesizer: 0.01%
+  Conversation: 0.01%
+  Radio: 0.01%
+  Outside, rural or natural: 0.00%
+  Outside, urban or manmade: 0.00%
+  Vehicle: 0.00%
+
+[9.6s - 10.56s]
+  Speech: 99.72%
+  Inside, small room: 2.54%
+  Narration, monologue: 0.20%
+  Inside, large room or hall: 0.09%
+  Conversation: 0.04%
+  Child speech, kid speaking: 0.01%
+  Radio: 0.00%
+  Television: 0.00%
+  Musical instrument: 0.00%
+  Speech synthesizer: 0.00%
+
+[10.08s - 11.04s]
+  Speech: 80.17%
+  Inside, small room: 6.01%
+  Telephone: 4.08%
+  Conversation: 1.82%
+  Television: 1.58%
+  Narration, monologue: 1.20%
+  Alarm: 1.17%
+  Radio: 1.16%
+  Child speech, kid speaking: 0.94%
+  Speech synthesizer: 0.61%
+
+[10.56s - 11.52s]
+  Vehicle horn, car horn, honking: 61.56%
+  Air horn, truck horn: 10.47%
+  Toot: 9.54%
+  Outside, urban or manmade: 5.51%
+  Inside, small room: 4.19%
+  Vehicle: 3.48%
+  Music: 2.65%
+  Wind instrument, woodwind instrument: 2.51%
+  Rail transport: 2.22%
+  Musical instrument: 2.17%
+
+[11.04s - 12.0s]
+  Vehicle horn, car horn, honking: 54.67%
+  Train horn: 38.03%
+  Vehicle: 29.57%
+  Toot: 22.53%
+  Train: 20.21%
+  Rail transport: 19.21%
+  Outside, urban or manmade: 8.29%
+  Railroad car, train wagon: 3.17%
+  Train whistle: 1.17%
+  Motor vehicle (road): 0.58%
+
+[11.52s - 12.48s]
+  Speech: 24.22%
+  Ice cream truck, ice cream van: 11.28%
+  Truck: 3.32%
+  Music: 2.59%
+  Motor vehicle (road): 2.19%
+  Vehicle: 2.13%
+  Outside, urban or manmade: 2.12%
+  Inside, small room: 1.79%
+  Car: 1.10%
+  Vehicle horn, car horn, honking: 0.75%
+
+[12.0s - 12.96s]
+  Music: 8.45%
+  Speech: 5.69%
+  Inside, small room: 3.98%
+  Outside, rural or natural: 0.72%
+  Inside, large room or hall: 0.62%
+  Musical instrument: 0.46%
+  Ice cream truck, ice cream van: 0.46%
+  Outside, urban or manmade: 0.39%
+  Television: 0.26%
+  Alarm clock: 0.24%
+
+[12.48s - 13.44s]
+  Music: 14.06%
+  Animal: 3.35%
+  Speech: 3.19%
+  Bird: 2.71%
+  Inside, small room: 2.69%
+  Wild animals: 2.33%
+  Pigeon, dove: 1.53%
+  Coo: 1.06%
+  Livestock, farm animals, working animals: 1.05%
+  Inside, large room or hall: 0.97%
+
+[12.96s - 13.92s]
+  Music: 19.02%
+  Inside, small room: 8.65%
+  Synthetic singing: 8.17%
+  Telephone: 5.81%
+  Television: 3.70%
+  Ringtone: 3.35%
+  Singing: 2.95%
+  Alarm: 2.75%
+  Radio: 2.01%
+  Musical instrument: 1.83%
+
+[13.44s - 14.4s]
+  Music: 19.54%
+  Synthetic singing: 7.85%
+  Singing: 7.73%
+  Inside, small room: 6.74%
+  Child speech, kid speaking: 6.41%
+  Child singing: 6.30%
+  Music for children: 2.42%
+  Speech: 1.99%
+  Lullaby: 1.60%
+  Musical instrument: 0.98%
+
+[13.92s - 14.88s]
+  Chicken, rooster: 23.28%
+  Livestock, farm animals, working animals: 22.18%
+  Fowl: 19.35%
+  Animal: 18.34%
+  Cluck: 10.77%
+  Inside, small room: 9.52%
+  Bird: 4.36%
+  Domestic animals, pets: 3.84%
+  Wild animals: 3.76%
+  Crying, sobbing: 3.35%
+
+[14.4s - 15.36s]
+  Animal: 95.29%
+  Livestock, farm animals, working animals: 92.91%
+  Chicken, rooster: 90.96%
+  Fowl: 89.75%
+  Cluck: 57.06%
+  Crowing, cock-a-doodle-doo: 31.77%
+  Bird: 28.82%
+  Wild animals: 25.45%
+  Domestic animals, pets: 2.32%
+  Inside, small room: 0.58%
+
+[14.88s - 15.84s]
+  Speech: 66.96%
+  Inside, small room: 8.00%
+  Writing: 3.57%
+  Child speech, kid speaking: 0.85%
+  Television: 0.78%
+  Tick: 0.63%
+  Tick-tock: 0.55%
+  Inside, large room or hall: 0.53%
+  Mechanisms: 0.52%
+  Rodents, rats, mice: 0.49%
+
+[15.36s - 16.32s]
+  Inside, small room: 14.69%
+  Rodents, rats, mice: 12.91%
+  Tick-tock: 12.05%
+  Clock: 10.97%
+  Mechanisms: 10.63%
+  Patter: 7.70%
+  Tick: 7.60%
+  Speech: 5.04%
+  Mouse: 4.15%
+  Animal: 3.32%
+
+[15.84s - 16.8s]
+  Speech: 65.93%
+  Inside, small room: 7.96%
+  Hiccup: 1.97%
+  Child speech, kid speaking: 1.72%
+  Inside, large room or hall: 0.48%
+  Laughter: 0.27%
+  Domestic animals, pets: 0.21%
+  Breathing: 0.19%
+  Cat: 0.17%
+  Conversation: 0.17%
+
+[16.32s - 17.28s]
+  Speech: 90.24%
+  Inside, small room: 10.63%
+  Child speech, kid speaking: 9.91%
+  Inside, large room or hall: 1.08%
+  Conversation: 0.76%
+  Laughter: 0.52%
+  Domestic animals, pets: 0.21%
+  Narration, monologue: 0.18%
+  Chuckle, chortle: 0.14%
+  Dog: 0.14%
+
+[16.8s - 17.76s]
+  Beatboxing: 34.77%
+  Speech: 11.10%
+  Fart: 8.26%
+  Inside, small room: 7.13%
+  Cough: 2.64%
+  Vocal music: 2.63%
+  Music: 2.12%
+  Percussion: 0.94%
+  Door: 0.89%
+  Wood block: 0.86%
+
+[17.28s - 18.24s]
+  Percussion: 6.71%
+  Music: 5.87%
+  Drum: 4.48%
+  Beatboxing: 4.23%
+  Musical instrument: 3.97%
+  Inside, small room: 3.75%
+  Wood block: 3.38%
+  Speech: 2.76%
+  Drum kit: 2.04%
+  Drum machine: 1.63%
+
+[17.76s - 18.72s]
+  Inside, small room: 5.50%
+  Cough: 5.27%
+  Speech: 2.75%
+  Music: 2.50%
+  Musical instrument: 1.29%
+  Percussion: 1.20%
+  Wood block: 0.76%
+  Drum: 0.67%
+  Inside, large room or hall: 0.28%
+  Drum kit: 0.23%
+
+[18.24s - 19.2s]
+  Speech: 25.80%
+  Inside, small room: 4.66%
+  Beatboxing: 1.05%
+  Wood block: 0.95%
+  Percussion: 0.82%
+  Drum: 0.66%
+  Cough: 0.65%
+  Tap: 0.60%
+  Hands: 0.42%
+  Musical instrument: 0.37%
+
+[18.72s - 19.68s]
+  Speech: 93.96%
+  Inside, small room: 5.89%
+  Child speech, kid speaking: 0.67%
+  Radio: 0.60%
+  Inside, large room or hall: 0.41%
+  Conversation: 0.40%
+  Television: 0.21%
+  Narration, monologue: 0.20%
+  Laughter: 0.18%
+  Musical instrument: 0.18%
+
+[19.2s - 20.16s]
+  Speech: 96.47%
+  Inside, small room: 2.52%
+  Narration, monologue: 0.85%
+  Radio: 0.64%
+  Inside, large room or hall: 0.14%
+  Conversation: 0.10%
+  Television: 0.08%
+  Speech synthesizer: 0.07%
+  Music: 0.06%
+  Telephone: 0.03%
+
+[19.68s - 20.64s]
+  Speech: 96.47%
+  Narration, monologue: 1.89%
+  Inside, small room: 1.11%
+  Conversation: 0.52%
+  Inside, large room or hall: 0.43%
+  Television: 0.19%
+  Radio: 0.14%
+  Speech synthesizer: 0.09%
+  Mechanisms: 0.05%
+  Musical instrument: 0.04%
+
+[20.16s - 20.8s]
+  Speech: 99.09%
+  Narration, monologue: 1.90%
+  Inside, small room: 0.65%
+  Conversation: 0.31%
+  Inside, large room or hall: 0.14%
+  Speech synthesizer: 0.13%
+  Radio: 0.06%
+  Television: 0.02%
+  Child speech, kid speaking: 0.01%
+  Music: 0.01%

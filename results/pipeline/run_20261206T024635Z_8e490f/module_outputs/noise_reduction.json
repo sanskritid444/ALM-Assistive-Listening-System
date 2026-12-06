@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run_20261206T024635Z_8e490f",
+  "stage": "noise_reduction",
+  "status": "success",
+  "source": "original",
+  "elapsed_seconds": 19.124,
+  "error": null,
+  "notes": [],
+  "module_output": {
+    "input_file": "test11.wav",
+    "output_file": "enhanced/enhanced_audio.wav",
+    "original_duration": 36.508,
+    "enhanced_duration": 36.508,
+    "original_sample_rate": 8000,
+    "enhanced_sample_rate": 48000,
+    "model_sample_rate": 48000,
+    "status": "success"
+  }
+}

@@ -1,0 +1,140 @@
+{
+    "audio_file": "sample_audio/two_people_clear.wav",
+    "duration": 119.56,
+    "speakers": [
+        "PERSON_A",
+        "PERSON_B"
+    ],
+    "segments": [
+        {
+            "speaker": "PERSON_A",
+            "start": 1.14,
+            "end": 6.63
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 7.36,
+            "end": 10.9
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 11.17,
+            "end": 12.71
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 12.84,
+            "end": 20.24
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 21.2,
+            "end": 27.21
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 25.83,
+            "end": 26.52
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 27.48,
+            "end": 28.37
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 28.63,
+            "end": 31.73
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 32.02,
+            "end": 35.56
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 36.3,
+            "end": 36.94
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 37.36,
+            "end": 44.05
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 44.45,
+            "end": 47.51
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 48.18,
+            "end": 53.77
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 54.17,
+            "end": 58.73
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 58.95,
+            "end": 63.39
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 63.83,
+            "end": 66.48
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 66.63,
+            "end": 67.6
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 67.24,
+            "end": 80.72
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 81.19,
+            "end": 81.38
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 81.86,
+            "end": 84.15
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 85.4,
+            "end": 92.33
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 92.77,
+            "end": 93.63
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 93.63,
+            "end": 103.67
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 103.11,
+            "end": 105.02
+        },
+        {
+            "speaker": "PERSON_A",
+            "start": 105.98,
+            "end": 118.99
+        },
+        {
+            "speaker": "PERSON_B",
+            "start": 118.45,
+            "end": 118.97
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "audio_file": "one_person_speaking.wav",
+    "expected_speakers": 1,
+    "detected_speakers": 1,
+    "processing_time": 1.92,
+    "total_segments": 2,
+    "segments": [
+        {
+            "speaker": "SPEAKER_00",
+            "start": 0.03,
+            "end": 34.08,
+            "duration": 34.05
+        },
+        {
+            "speaker": "SPEAKER_00",
+            "start": 35.52,
+            "end": 37.11,
+            "duration": 1.59
+        }
+    ]
+}

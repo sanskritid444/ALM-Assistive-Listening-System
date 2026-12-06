@@ -1,0 +1,15 @@
+{
+    "audio_file": "sample_audio/one_person_clear.wav",
+    "reference_segments": 25,
+    "predicted_segments": 26,
+    "reference_speakers": 1,
+    "predicted_speakers": 1,
+    "collar_seconds": 0.25,
+    "skip_overlap": false,
+    "diarization_error_rate": 0.10688048736785546,
+    "missed_speech_rate": 0.07391148539688247,
+    "false_alarm_rate": 0.032969001970972994,
+    "speaker_confusion_rate": 0.0,
+    "processing_time_seconds": 67.94,
+    "recording_duration_seconds": 73.62
+}

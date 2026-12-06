@@ -1,0 +1,5343 @@
+{
+    "audio_file": "environment_test.wav",
+    "duration_seconds": 20.8,
+    "sample_rate": 16000,
+    "model": "Google YAMNet",
+    "total_sound_classes": 521,
+    "total_segments": 43,
+    "segments": [
+        {
+            "start_seconds": 0.0,
+            "end_seconds": 0.96,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9376
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0242
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0132
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0062
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0054
+                },
+                {
+                    "sound": "Clicking",
+                    "confidence": 0.0049
+                },
+                {
+                    "sound": "Silence",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Tick",
+                    "confidence": 0.0011
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 0.48,
+            "end_seconds": 1.44,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9975
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.018
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.016
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Guitar",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Plucked string instrument",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 0.96,
+            "end_seconds": 1.92,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9995
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0279
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0135
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Silence",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 1.44,
+            "end_seconds": 2.4,
+            "predictions": [
+                {
+                    "sound": "Mechanical fan",
+                    "confidence": 0.2785
+                },
+                {
+                    "sound": "Tick",
+                    "confidence": 0.1754
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.171
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.1701
+                },
+                {
+                    "sound": "Squish",
+                    "confidence": 0.1596
+                },
+                {
+                    "sound": "Mouse",
+                    "confidence": 0.1355
+                },
+                {
+                    "sound": "Clock",
+                    "confidence": 0.1317
+                },
+                {
+                    "sound": "Tick-tock",
+                    "confidence": 0.1276
+                },
+                {
+                    "sound": "Camera",
+                    "confidence": 0.1169
+                },
+                {
+                    "sound": "Silence",
+                    "confidence": 0.0996
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0465
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0292
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0138
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0114
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0084
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0075
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0073
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0034
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.002
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0019
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 1.92,
+            "end_seconds": 2.88,
+            "predictions": [
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.4652
+                },
+                {
+                    "sound": "Rodents, rats, mice",
+                    "confidence": 0.0741
+                },
+                {
+                    "sound": "Squish",
+                    "confidence": 0.0527
+                },
+                {
+                    "sound": "Scissors",
+                    "confidence": 0.0518
+                },
+                {
+                    "sound": "Patter",
+                    "confidence": 0.0448
+                },
+                {
+                    "sound": "Animal",
+                    "confidence": 0.0393
+                },
+                {
+                    "sound": "Mouse",
+                    "confidence": 0.0367
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.0362
+                },
+                {
+                    "sound": "Tick",
+                    "confidence": 0.0339
+                },
+                {
+                    "sound": "Tick-tock",
+                    "confidence": 0.0293
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0179
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0058
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0011
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 2.4,
+            "end_seconds": 3.36,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9297
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.1096
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0873
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0042
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.002
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0016
+                },
+                {
+                    "sound": "Babbling",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Laughter",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Crying, sobbing",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.0004
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 2.88,
+            "end_seconds": 3.84,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9289
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0853
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0351
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0159
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0147
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.0015
+                },
+                {
+                    "sound": "Writing",
+                    "confidence": 0.0012
+                },
+                {
+                    "sound": "Hands",
+                    "confidence": 0.001
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 3.36,
+            "end_seconds": 4.32,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.8297
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.1415
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0366
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.0031
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0022
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0019
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Hands",
+                    "confidence": 0.0005
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 3.84,
+            "end_seconds": 4.8,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.5235
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.1126
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0362
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.0064
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0063
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0034
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.003
+                },
+                {
+                    "sound": "Hands",
+                    "confidence": 0.0023
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0019
+                },
+                {
+                    "sound": "Laughter",
+                    "confidence": 0.0016
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 4.32,
+            "end_seconds": 5.28,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9914
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.1459
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0642
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0065
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0042
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0026
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.0002
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 4.8,
+            "end_seconds": 5.76,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.993
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0327
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0074
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0025
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0001
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 5.28,
+            "end_seconds": 6.24,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9848
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0217
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.002
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0011
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0009
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0003
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 5.76,
+            "end_seconds": 6.72,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.6878
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.026
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0243
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0088
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0081
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0027
+                },
+                {
+                    "sound": "Buzzer",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.002
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.026
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0088
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.001
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 6.24,
+            "end_seconds": 7.2,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.7726
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0266
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0055
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0051
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0048
+                },
+                {
+                    "sound": "Jingle, tinkle",
+                    "confidence": 0.0045
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0045
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.004
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0036
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0036
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0036
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0013
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 6.72,
+            "end_seconds": 7.68,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.8587
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0183
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0176
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0074
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0032
+                },
+                {
+                    "sound": "Vehicle",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0012
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0074
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 7.2,
+            "end_seconds": 8.16,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.8023
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0127
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0101
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0059
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0056
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0041
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.004
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0032
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.003
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.002
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0056
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0009
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 7.68,
+            "end_seconds": 8.64,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9495
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0553
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.016
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.007
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0068
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0028
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0023
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0023
+                },
+                {
+                    "sound": "Beep, bleep",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.001
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0068
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 8.16,
+            "end_seconds": 9.12,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.5728
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0595
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0351
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0247
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0238
+                },
+                {
+                    "sound": "Beep, bleep",
+                    "confidence": 0.0058
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0052
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.005
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.0049
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0044
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0247
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0238
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0009
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 8.64,
+            "end_seconds": 9.6,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9679
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0175
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0118
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0058
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0032
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0032
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.003
+                },
+                {
+                    "sound": "Bird",
+                    "confidence": 0.0029
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Animal",
+                    "confidence": 0.0016
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 9.12,
+            "end_seconds": 10.08,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9966
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.007
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0051
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Vehicle",
+                    "confidence": 0.0
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 9.6,
+            "end_seconds": 10.56,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9972
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0254
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.002
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0009
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 10.08,
+            "end_seconds": 11.04,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.8017
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0601
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0408
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0182
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0158
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.012
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0117
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0116
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0094
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0061
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0117
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0026
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 10.56,
+            "end_seconds": 11.52,
+            "predictions": [
+                {
+                    "sound": "Vehicle horn, car horn, honking",
+                    "confidence": 0.6156
+                },
+                {
+                    "sound": "Air horn, truck horn",
+                    "confidence": 0.1047
+                },
+                {
+                    "sound": "Toot",
+                    "confidence": 0.0954
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0551
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0419
+                },
+                {
+                    "sound": "Vehicle",
+                    "confidence": 0.0348
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0265
+                },
+                {
+                    "sound": "Wind instrument, woodwind instrument",
+                    "confidence": 0.0251
+                },
+                {
+                    "sound": "Rail transport",
+                    "confidence": 0.0222
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0217
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0155
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0012
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 11.04,
+            "end_seconds": 12.0,
+            "predictions": [
+                {
+                    "sound": "Vehicle horn, car horn, honking",
+                    "confidence": 0.5467
+                },
+                {
+                    "sound": "Train horn",
+                    "confidence": 0.3803
+                },
+                {
+                    "sound": "Vehicle",
+                    "confidence": 0.2957
+                },
+                {
+                    "sound": "Toot",
+                    "confidence": 0.2253
+                },
+                {
+                    "sound": "Train",
+                    "confidence": 0.2021
+                },
+                {
+                    "sound": "Rail transport",
+                    "confidence": 0.1921
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0829
+                },
+                {
+                    "sound": "Railroad car, train wagon",
+                    "confidence": 0.0317
+                },
+                {
+                    "sound": "Train whistle",
+                    "confidence": 0.0117
+                },
+                {
+                    "sound": "Motor vehicle (road)",
+                    "confidence": 0.0058
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 11.52,
+            "end_seconds": 12.48,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.2422
+                },
+                {
+                    "sound": "Ice cream truck, ice cream van",
+                    "confidence": 0.1128
+                },
+                {
+                    "sound": "Truck",
+                    "confidence": 0.0332
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0259
+                },
+                {
+                    "sound": "Motor vehicle (road)",
+                    "confidence": 0.0219
+                },
+                {
+                    "sound": "Vehicle",
+                    "confidence": 0.0213
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0212
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0179
+                },
+                {
+                    "sound": "Car",
+                    "confidence": 0.011
+                },
+                {
+                    "sound": "Vehicle horn, car horn, honking",
+                    "confidence": 0.0075
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0064
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.004
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.004
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0027
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0025
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 12.0,
+            "end_seconds": 12.96,
+            "predictions": [
+                {
+                    "sound": "Music",
+                    "confidence": 0.0845
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0569
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0398
+                },
+                {
+                    "sound": "Outside, rural or natural",
+                    "confidence": 0.0072
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0062
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0046
+                },
+                {
+                    "sound": "Ice cream truck, ice cream van",
+                    "confidence": 0.0046
+                },
+                {
+                    "sound": "Outside, urban or manmade",
+                    "confidence": 0.0039
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0026
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0024
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 12.48,
+            "end_seconds": 13.44,
+            "predictions": [
+                {
+                    "sound": "Music",
+                    "confidence": 0.1406
+                },
+                {
+                    "sound": "Animal",
+                    "confidence": 0.0335
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0319
+                },
+                {
+                    "sound": "Bird",
+                    "confidence": 0.0271
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0269
+                },
+                {
+                    "sound": "Wild animals",
+                    "confidence": 0.0233
+                },
+                {
+                    "sound": "Pigeon, dove",
+                    "confidence": 0.0153
+                },
+                {
+                    "sound": "Coo",
+                    "confidence": 0.0106
+                },
+                {
+                    "sound": "Livestock, farm animals, working animals",
+                    "confidence": 0.0105
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0097
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0011
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 12.96,
+            "end_seconds": 13.92,
+            "predictions": [
+                {
+                    "sound": "Music",
+                    "confidence": 0.1902
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0865
+                },
+                {
+                    "sound": "Synthetic singing",
+                    "confidence": 0.0817
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0581
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.037
+                },
+                {
+                    "sound": "Ringtone",
+                    "confidence": 0.0335
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.0295
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0275
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0201
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0183
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0275
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0182
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0078
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0028
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0028
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 13.44,
+            "end_seconds": 14.4,
+            "predictions": [
+                {
+                    "sound": "Music",
+                    "confidence": 0.1954
+                },
+                {
+                    "sound": "Synthetic singing",
+                    "confidence": 0.0785
+                },
+                {
+                    "sound": "Singing",
+                    "confidence": 0.0773
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0674
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0641
+                },
+                {
+                    "sound": "Child singing",
+                    "confidence": 0.063
+                },
+                {
+                    "sound": "Music for children",
+                    "confidence": 0.0242
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0199
+                },
+                {
+                    "sound": "Lullaby",
+                    "confidence": 0.016
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0098
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 13.92,
+            "end_seconds": 14.88,
+            "predictions": [
+                {
+                    "sound": "Chicken, rooster",
+                    "confidence": 0.2328
+                },
+                {
+                    "sound": "Livestock, farm animals, working animals",
+                    "confidence": 0.2218
+                },
+                {
+                    "sound": "Fowl",
+                    "confidence": 0.1935
+                },
+                {
+                    "sound": "Animal",
+                    "confidence": 0.1834
+                },
+                {
+                    "sound": "Cluck",
+                    "confidence": 0.1077
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0952
+                },
+                {
+                    "sound": "Bird",
+                    "confidence": 0.0436
+                },
+                {
+                    "sound": "Domestic animals, pets",
+                    "confidence": 0.0384
+                },
+                {
+                    "sound": "Wild animals",
+                    "confidence": 0.0376
+                },
+                {
+                    "sound": "Crying, sobbing",
+                    "confidence": 0.0335
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 14.4,
+            "end_seconds": 15.36,
+            "predictions": [
+                {
+                    "sound": "Animal",
+                    "confidence": 0.9529
+                },
+                {
+                    "sound": "Livestock, farm animals, working animals",
+                    "confidence": 0.9291
+                },
+                {
+                    "sound": "Chicken, rooster",
+                    "confidence": 0.9096
+                },
+                {
+                    "sound": "Fowl",
+                    "confidence": 0.8975
+                },
+                {
+                    "sound": "Cluck",
+                    "confidence": 0.5706
+                },
+                {
+                    "sound": "Crowing, cock-a-doodle-doo",
+                    "confidence": 0.3177
+                },
+                {
+                    "sound": "Bird",
+                    "confidence": 0.2882
+                },
+                {
+                    "sound": "Wild animals",
+                    "confidence": 0.2545
+                },
+                {
+                    "sound": "Domestic animals, pets",
+                    "confidence": 0.0232
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0058
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 14.88,
+            "end_seconds": 15.84,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.6696
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.08
+                },
+                {
+                    "sound": "Writing",
+                    "confidence": 0.0357
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0085
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0078
+                },
+                {
+                    "sound": "Tick",
+                    "confidence": 0.0063
+                },
+                {
+                    "sound": "Tick-tock",
+                    "confidence": 0.0055
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0053
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.0052
+                },
+                {
+                    "sound": "Rodents, rats, mice",
+                    "confidence": 0.0049
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0016
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 15.36,
+            "end_seconds": 16.32,
+            "predictions": [
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.1469
+                },
+                {
+                    "sound": "Rodents, rats, mice",
+                    "confidence": 0.1291
+                },
+                {
+                    "sound": "Tick-tock",
+                    "confidence": 0.1205
+                },
+                {
+                    "sound": "Clock",
+                    "confidence": 0.1097
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.1063
+                },
+                {
+                    "sound": "Patter",
+                    "confidence": 0.077
+                },
+                {
+                    "sound": "Tick",
+                    "confidence": 0.076
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0504
+                },
+                {
+                    "sound": "Mouse",
+                    "confidence": 0.0415
+                },
+                {
+                    "sound": "Animal",
+                    "confidence": 0.0332
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0107
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0024
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0004
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 15.84,
+            "end_seconds": 16.8,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.6593
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0796
+                },
+                {
+                    "sound": "Hiccup",
+                    "confidence": 0.0197
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0172
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0048
+                },
+                {
+                    "sound": "Laughter",
+                    "confidence": 0.0027
+                },
+                {
+                    "sound": "Domestic animals, pets",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Breathing",
+                    "confidence": 0.0019
+                },
+                {
+                    "sound": "Cat",
+                    "confidence": 0.0017
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0017
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 16.32,
+            "end_seconds": 17.28,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9024
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.1063
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0991
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0108
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0076
+                },
+                {
+                    "sound": "Laughter",
+                    "confidence": 0.0052
+                },
+                {
+                    "sound": "Domestic animals, pets",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Chuckle, chortle",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Dog",
+                    "confidence": 0.0014
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 16.8,
+            "end_seconds": 17.76,
+            "predictions": [
+                {
+                    "sound": "Beatboxing",
+                    "confidence": 0.3477
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.111
+                },
+                {
+                    "sound": "Fart",
+                    "confidence": 0.0826
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0713
+                },
+                {
+                    "sound": "Cough",
+                    "confidence": 0.0264
+                },
+                {
+                    "sound": "Vocal music",
+                    "confidence": 0.0263
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0212
+                },
+                {
+                    "sound": "Percussion",
+                    "confidence": 0.0094
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0089
+                },
+                {
+                    "sound": "Wood block",
+                    "confidence": 0.0086
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0089
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0081
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 17.28,
+            "end_seconds": 18.24,
+            "predictions": [
+                {
+                    "sound": "Percussion",
+                    "confidence": 0.0671
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0587
+                },
+                {
+                    "sound": "Drum",
+                    "confidence": 0.0448
+                },
+                {
+                    "sound": "Beatboxing",
+                    "confidence": 0.0423
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0397
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0375
+                },
+                {
+                    "sound": "Wood block",
+                    "confidence": 0.0338
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0276
+                },
+                {
+                    "sound": "Drum kit",
+                    "confidence": 0.0204
+                },
+                {
+                    "sound": "Drum machine",
+                    "confidence": 0.0163
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0055
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 17.76,
+            "end_seconds": 18.72,
+            "predictions": [
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.055
+                },
+                {
+                    "sound": "Cough",
+                    "confidence": 0.0527
+                },
+                {
+                    "sound": "Speech",
+                    "confidence": 0.0275
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.025
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0129
+                },
+                {
+                    "sound": "Percussion",
+                    "confidence": 0.012
+                },
+                {
+                    "sound": "Wood block",
+                    "confidence": 0.0076
+                },
+                {
+                    "sound": "Drum",
+                    "confidence": 0.0067
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0028
+                },
+                {
+                    "sound": "Drum kit",
+                    "confidence": 0.0023
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 18.24,
+            "end_seconds": 19.2,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.258
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0466
+                },
+                {
+                    "sound": "Beatboxing",
+                    "confidence": 0.0105
+                },
+                {
+                    "sound": "Wood block",
+                    "confidence": 0.0095
+                },
+                {
+                    "sound": "Percussion",
+                    "confidence": 0.0082
+                },
+                {
+                    "sound": "Drum",
+                    "confidence": 0.0066
+                },
+                {
+                    "sound": "Cough",
+                    "confidence": 0.0065
+                },
+                {
+                    "sound": "Tap",
+                    "confidence": 0.006
+                },
+                {
+                    "sound": "Hands",
+                    "confidence": 0.0042
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0037
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0028
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 18.72,
+            "end_seconds": 19.68,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9396
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0589
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0067
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.006
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0041
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.004
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0021
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.002
+                },
+                {
+                    "sound": "Laughter",
+                    "confidence": 0.0018
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0018
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 19.2,
+            "end_seconds": 20.16,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9647
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0252
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0085
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0064
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.001
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0008
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0007
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Telephone",
+                    "confidence": 0.0003
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0003
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 19.68,
+            "end_seconds": 20.64,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9647
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.0189
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0111
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0052
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0043
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0019
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0009
+                },
+                {
+                    "sound": "Mechanisms",
+                    "confidence": 0.0005
+                },
+                {
+                    "sound": "Musical instrument",
+                    "confidence": 0.0004
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Door",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        },
+        {
+            "start_seconds": 20.16,
+            "end_seconds": 20.8,
+            "predictions": [
+                {
+                    "sound": "Speech",
+                    "confidence": 0.9909
+                },
+                {
+                    "sound": "Narration, monologue",
+                    "confidence": 0.019
+                },
+                {
+                    "sound": "Inside, small room",
+                    "confidence": 0.0065
+                },
+                {
+                    "sound": "Conversation",
+                    "confidence": 0.0031
+                },
+                {
+                    "sound": "Inside, large room or hall",
+                    "confidence": 0.0014
+                },
+                {
+                    "sound": "Speech synthesizer",
+                    "confidence": 0.0013
+                },
+                {
+                    "sound": "Radio",
+                    "confidence": 0.0006
+                },
+                {
+                    "sound": "Television",
+                    "confidence": 0.0002
+                },
+                {
+                    "sound": "Child speech, kid speaking",
+                    "confidence": 0.0001
+                },
+                {
+                    "sound": "Music",
+                    "confidence": 0.0001
+                }
+            ],
+            "diagnostic_predictions": [
+                {
+                    "sound": "Bellow",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Belly laugh",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Cowbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Tubular bells",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Church bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Jingle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Bicycle bell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Car alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Engine knocking",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Doorbell",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Sliding door",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Knock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Telephone bell ringing",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Alarm clock",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Smoke detector, smoke alarm",
+                    "confidence": 0.0
+                },
+                {
+                    "sound": "Fire alarm",
+                    "confidence": 0.0
+                }
+            ]
+        }
+    ],
+    "processing_time_seconds": 3.879
+}

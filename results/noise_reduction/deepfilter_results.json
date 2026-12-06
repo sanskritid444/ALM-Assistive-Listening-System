@@ -1,0 +1,11 @@
+{
+    "input_file": "sample_audio\\test11.wav",
+    "output_file": "results\\noise_reduction\\test11_enhanced.wav",
+    "original_duration": 36.508,
+    "enhanced_duration": 36.508,
+    "original_sample_rate": 8000,
+    "enhanced_sample_rate": 48000,
+    "model_sample_rate": 48000,
+    "status": "success",
+    "processing_time_seconds": 6.423
+}

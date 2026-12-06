@@ -1,0 +1,22 @@
+# Member 1 - Audio AI & ML: fine-tuned Whisper inference + evaluation
+# Python 3.10 - 3.13
+#
+# PyTorch: for an NVIDIA GPU, install torch FIRST using the command from
+# https://pytorch.org/get-started/locally/ (pick your CUDA version), e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# then: pip install -r requirements.txt
+#
+# Tested with transformers 4.46 and 5.25. Use a version at least as new as the
+# one your Kaggle notebook saved the model with (see "transformers_version" in
+# models/whisper/config.json).
+torch>=2.1
+transformers>=4.40
+safetensors>=0.4
+numpy>=1.24
+soundfile>=0.12         # WAV / FLAC / OGG / MP3 (libsndfile is bundled in the wheel)
+librosa>=0.10           # high-quality resampling to 16 kHz (via soxr)
+soxr>=0.3
+jiwer>=3.0              # WER / CER
+pandas>=2.0
+
+# Optional system tool (not pip): FFmpeg on PATH, for .m4a / .aac / .webm / .mp4 audio.

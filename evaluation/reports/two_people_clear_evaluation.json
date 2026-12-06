@@ -1,0 +1,15 @@
+{
+    "audio_file": "sample_audio/two_people_clear.wav",
+    "reference_segments": 26,
+    "predicted_segments": 42,
+    "reference_speakers": 2,
+    "predicted_speakers": 2,
+    "collar_seconds": 0.25,
+    "skip_overlap": false,
+    "diarization_error_rate": 0.13037713612256932,
+    "missed_speech_rate": 0.08014142604596337,
+    "false_alarm_rate": 0.04954822235317244,
+    "speaker_confusion_rate": 0.0006874877234335129,
+    "processing_time_seconds": 107.08,
+    "recording_duration_seconds": 119.56
+}

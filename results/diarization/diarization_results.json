@@ -1,0 +1,36 @@
+{
+    "audio_file": "one_person_speaking.wav",
+    "processing_time_seconds": 27.88,
+    "total_segments": 4,
+    "number_of_speakers": 2,
+    "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+    ],
+    "segments": [
+        {
+            "speaker": "SPEAKER_01",
+            "start": 0.03,
+            "end": 34.08,
+            "duration": 34.05
+        },
+        {
+            "speaker": "SPEAKER_00",
+            "start": 2.02,
+            "end": 2.19,
+            "duration": 0.17
+        },
+        {
+            "speaker": "SPEAKER_00",
+            "start": 20.55,
+            "end": 21.29,
+            "duration": 0.74
+        },
+        {
+            "speaker": "SPEAKER_01",
+            "start": 35.52,
+            "end": 37.11,
+            "duration": 1.59
+        }
+    ]
+}

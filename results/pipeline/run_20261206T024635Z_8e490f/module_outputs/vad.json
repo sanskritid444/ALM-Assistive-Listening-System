@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run_20261206T024635Z_8e490f",
+  "stage": "vad",
+  "status": "success",
+  "source": "enhanced",
+  "elapsed_seconds": 18.474,
+  "error": null,
+  "notes": [],
+  "module_output": {
+    "audio_file": "enhanced/enhanced_audio.wav",
+    "sample_rate": 16000,
+    "total_duration": 36.508,
+    "speech_segments": [
+      {
+        "segment_id": 1,
+        "start": 1.1,
+        "end": 2.4,
+        "duration": 1.3,
+        "label": "speech"
+      },
+      {
+        "segment_id": 2,
+        "start": 2.4,
+        "end": 3.8,
+        "duration": 1.4,
+        "label": "speech"
+      },
+      {
+        "segment_id": 3,
+        "start": 4.1,
+        "end": 6.4,
+        "duration": 2.3,
+        "label": "speech"
+      },
+      {
+        "segment_id": 4,
+        "start": 6.6,
+        "end": 7.8,
+        "duration": 1.2,
+        "label": "speech"
+      },
+      {
+        "segment_id": 5,
+        "start": 7.9,
+        "end": 12.4,
+        "duration": 4.5,
+        "label": "speech"
+      },
+      {
+        "segment_id": 6,
+        "start": 13.0,
+        "end": 22.0,
+        "duration": 9.0,
+        "label": "speech"
+      },
+      {
+        "segment_id": 7,
+        "start": 22.8,
+        "end": 24.9,
+        "duration": 2.1,
+        "label": "speech"
+      },
+      {
+        "segment_id": 8,
+        "start": 24.9,
+        "end": 26.9,
+        "duration": 2.0,
+        "label": "speech"
+      },
+      {
+        "segment_id": 9,
+        "start": 27.5,
+        "end": 29.8,
+        "duration": 2.3,
+        "label": "speech"
+      },
+      {
+        "segment_id": 10,
+        "start": 30.0,
+        "end": 36.4,
+        "duration": 6.4,
+        "label": "speech"
+      }
+    ],
+    "speech_segment_count": 10
+  }
+}

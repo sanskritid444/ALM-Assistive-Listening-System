@@ -1,0 +1,33 @@
+
+{
+    "audio_file": "sample_audio/one_person_clear.wav",
+    "duration": 73.62,
+    "speakers": ["PERSON_A"],
+    "segments": [
+        {"speaker": "PERSON_A", "start": 0.80, "end": 3.52},
+        {"speaker": "PERSON_A", "start": 3.96, "end": 7.90},
+        {"speaker": "PERSON_A", "start": 8.37, "end": 9.26},
+        {"speaker": "PERSON_A", "start": 9.56, "end": 12.71},
+        {"speaker": "PERSON_A", "start": 13.11, "end": 14.62},
+        {"speaker": "PERSON_A", "start": 15.27, "end": 16.95},
+        {"speaker": "PERSON_A", "start": 16.99, "end": 20.03},
+        {"speaker": "PERSON_A", "start": 20.61, "end": 23.03},
+        {"speaker": "PERSON_A", "start": 23.29, "end": 24.92},
+        {"speaker": "PERSON_A", "start": 25.18, "end": 27.02},
+        {"speaker": "PERSON_A", "start": 27.56, "end": 32.82},
+        {"speaker": "PERSON_A", "start": 33.66, "end": 34.93},
+        {"speaker": "PERSON_A", "start": 35.32, "end": 37.05},
+        {"speaker": "PERSON_A", "start": 37.42, "end": 40.81},
+        {"speaker": "PERSON_A", "start": 41.25, "end": 42.43},
+        {"speaker": "PERSON_A", "start": 42.84, "end": 43.89},
+        {"speaker": "PERSON_A", "start": 44.34, "end": 46.29},
+        {"speaker": "PERSON_A", "start": 46.94, "end": 48.97},
+        {"speaker": "PERSON_A", "start": 49.36, "end": 53.69},
+        {"speaker": "PERSON_A", "start": 54.39, "end": 56.21},
+        {"speaker": "PERSON_A", "start": 56.58, "end": 58.88},
+        {"speaker": "PERSON_A", "start": 59.61, "end": 64.18},
+        {"speaker": "PERSON_A", "start": 64.66, "end": 66.87},
+        {"speaker": "PERSON_A", "start": 67.19, "end": 69.27},
+        {"speaker": "PERSON_A", "start": 69.52, "end": 73.59}
+    ]
+}

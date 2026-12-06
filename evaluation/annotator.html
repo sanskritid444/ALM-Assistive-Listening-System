@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALM - Audio Annotation Tool</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #121826;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 {
+    color: #93c5fd;
+}
+
+.panel {
+    background: #1e293b;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+button, select {
+    padding: 10px 14px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+input, select {
+    background: #334155;
+    color: white;
+}
+
+.time {
+    font-size: 22px;
+    color: #93c5fd;
+    font-weight: bold;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #475569;
+    text-align: left;
+}
+
+th {
+    color: #93c5fd;
+}
+
+.delete {
+    background: #b91c1c;
+}
+
+.note {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.status {
+    color: #86efac;
+    margin-top: 12px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>ALM Audio Annotation Tool</h1>
+    <p class="note">
+        Listen to the recording and mark when each speaker talks.
+        For overlapping speech, create separate segments for both speakers.
+    </p>
+
+    <div class="panel">
+        <h3>Audio Recording</h3>
+
+        <audio id="audio" controls>
+           <source src="../sample_audio/one_person_clear.wav" type="audio/wav">
+            Your browser does not support audio playback.
+        </audio>
+
+        <div class="time" id="currentTime">00:00.00</div>
+        <p class="note">Current playback position</p>
+    </div>
+
+    <div class="panel">
+        <h3>Mark Speaker Speech</h3>
+
+        <label for="speaker">Select speaker:</label>
+        <select id="speaker">
+            <option value="PERSON_A">PERSON_A</option>
+            <option value="PERSON_B">PERSON_B</option>
+        </select>
+
+        <div class="controls">
+            <button id="setStart">Set Start Time</button>
+            <span id="startDisplay">Start: Not set</span>
+        </div>
+
+        <div class="controls">
+            <button id="setEnd">Set End Time</button>
+            <span id="endDisplay">End: Not set</span>
+        </div>
+
+        <button id="addSegment">Add Speech Segment</button>
+
+        <p class="note">
+            1. Play the recording.<br>
+            2. Pause when a speaker starts talking and click Set Start Time.<br>
+            3. Continue playing, then pause when that speech ends and click Set End Time.<br>
+            4. Click Add Speech Segment.<br>
+            5. Repeat for the other speaker, even if their speech overlaps.
+        </p>
+
+        <p class="status" id="status"></p>
+    </div>
+
+    <div class="panel">
+        <h3>Annotated Segments</h3>
+
+        <p id="segmentCount">Total segments: 0</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Speaker</th>
+                    <th>Start (sec)</th>
+                    <th>End (sec)</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="segmentTable"></tbody>
+        </table>
+
+        <div class="controls">
+            <button id="exportJson">Export Ground Truth JSON</button>
+            <button id="clearAll" class="delete">Clear All</button>
+        </div>
+    </div>
+
+</div>
+
+<script>
+const audio = document.getElementById("audio");
+const currentTime = document.getElementById("currentTime");
+const speakerSelect = document.getElementById("speaker");
+const startDisplay = document.getElementById("startDisplay");
+const endDisplay = document.getElementById("endDisplay");
+const status = document.getElementById("status");
+const table = document.getElementById("segmentTable");
+const segmentCount = document.getElementById("segmentCount");
+
+let startTime = null;
+let endTime = null;
+let segments = [];
+
+function formatTime(seconds) {
+    const minutes = Math.floor(seconds / 60);
+    const remaining = (seconds % 60).toFixed(2);
+    return `${String(minutes).padStart(2, "0")}:${String(remaining).padStart(5, "0")}`;
+}
+
+audio.addEventListener("timeupdate", () => {
+    currentTime.textContent = formatTime(audio.currentTime);
+});
+
+document.getElementById("setStart").addEventListener("click", () => {
+    startTime = audio.currentTime;
+    startDisplay.textContent = "Start: " + startTime.toFixed(2) + " sec";
+    status.textContent = "Start time recorded.";
+});
+
+document.getElementById("setEnd").addEventListener("click", () => {
+    endTime = audio.currentTime;
+    endDisplay.textContent = "End: " + endTime.toFixed(2) + " sec";
+    status.textContent = "End time recorded.";
+});
+
+document.getElementById("addSegment").addEventListener("click", () => {
+    if (startTime === null || endTime === null) {
+        status.textContent = "Please set both start and end times.";
+        return;
+    }
+
+    if (endTime <= startTime) {
+        status.textContent = "End time must be after start time.";
+        return;
+    }
+
+    segments.push({
+        speaker: speakerSelect.value,
+        start: Number(startTime.toFixed(2)),
+        end: Number(endTime.toFixed(2))
+    });
+
+    segments.sort((a, b) => a.start - b.start);
+    renderSegments();
+
+    startTime = null;
+    endTime = null;
+    startDisplay.textContent = "Start: Not set";
+    endDisplay.textContent = "End: Not set";
+    status.textContent = "Speech segment added successfully.";
+});
+
+function renderSegments() {
+    table.innerHTML = "";
+
+    segments.forEach((segment, index) => {
+        const row = document.createElement("tr");
+
+        [segment.speaker, segment.start.toFixed(2), segment.end.toFixed(2)]
+            .forEach(value => {
+                const cell = document.createElement("td");
+                cell.textContent = value;
+                row.appendChild(cell);
+            });
+
+        const actionCell = document.createElement("td");
+        const deleteButton = document.createElement("button");
+        deleteButton.textContent = "Delete";
+        deleteButton.className = "delete";
+
+        deleteButton.addEventListener("click", () => {
+            segments.splice(index, 1);
+            renderSegments();
+        });
+
+        actionCell.appendChild(deleteButton);
+        row.appendChild(actionCell);
+        table.appendChild(row);
+    });
+
+    segmentCount.textContent = "Total segments: " + segments.length;
+}
+
+document.getElementById("clearAll").addEventListener("click", () => {
+    if (confirm("Delete all annotated segments?")) {
+        segments = [];
+        renderSegments();
+        status.textContent = "All segments cleared.";
+    }
+});
+
+document.getElementById("exportJson").addEventListener("click", () => {
+    if (segments.length === 0) {
+        status.textContent = "Add at least one segment before exporting.";
+        return;
+    }
+
+    const data = {
+        audio_file: "sample_audio/two_people_clear.wav",
+        duration: Number(audio.duration.toFixed(2)),
+        speakers: ["PERSON_A", "PERSON_B"],
+        segments: segments
+    };
+
+    const blob = new Blob(
+        [JSON.stringify(data, null, 4)],
+        { type: "application/json" }
+    );
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "two_people_clear.json";
+    link.click();
+
+    URL.revokeObjectURL(url);
+    status.textContent = "Ground truth JSON exported.";
+});
+</script>
+
+</body>
+</html>

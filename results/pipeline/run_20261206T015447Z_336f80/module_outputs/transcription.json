@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run_20261206T015447Z_336f80",
+  "stage": "transcription",
+  "status": "success",
+  "source": "enhanced",
+  "elapsed_seconds": 143.228,
+  "error": null,
+  "notes": [
+    "full-recording transcript; no word or segment timestamps"
+  ],
+  "module_output": {
+    "text": "and i come from a beautiful district chamoli from chamoli zewal it is a nukrat hand and i am a homemaker mother to two i possess an mba degree too ah that's a bit about me my hobbies are my hobby changes with time actually so now it is my hobby is to converge with people like me yeah for me also actually i'm a bit of a guy to graduate",
+    "audio_seconds": 36.508,
+    "inference_seconds": 39.96,
+    "num_windows": 2,
+    "silent": false,
+    "real_time_factor": 1.0946,
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,24 @@
+SILERO VAD TEST REPORT
+=====================
+
+Audio duration: 36.508 seconds
+Speech segments: 14
+Processing time: 0.814 seconds
+
+Segment 1: 1.1s - 2.4s
+Segment 2: 2.4s - 3.8s
+Segment 3: 4.1s - 6.4s
+Segment 4: 6.6s - 7.8s
+Segment 5: 7.9s - 9.5s
+Segment 6: 9.5s - 12.4s
+Segment 7: 13.0s - 16.2s
+Segment 8: 16.2s - 18.3s
+Segment 9: 18.5s - 22.0s
+Segment 10: 22.8s - 24.9s
+Segment 11: 25.0s - 26.8s
+Segment 12: 27.5s - 29.8s
+Segment 13: 30.5s - 33.3s
+Segment 14: 33.5s - 36.4s
+
+Speech detection: PASS
+Silence detection: PASS

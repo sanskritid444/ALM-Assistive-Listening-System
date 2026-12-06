@@ -1,0 +1,10 @@
+SPEAKER DIARIZATION RESULTS
+========================================
+Audio: one_person_speaking.wav
+Processing time: 27.88 seconds
+Number of speakers: 2
+
+0.03s - 34.08s | SPEAKER_01
+2.02s - 2.19s | SPEAKER_00
+20.55s - 21.29s | SPEAKER_00
+35.52s - 37.11s | SPEAKER_01

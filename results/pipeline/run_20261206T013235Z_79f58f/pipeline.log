@@ -1,0 +1,60 @@
+2026-12-06 07:02:35,787 INFO    Run run_20261206T013235Z_79f58f started for test11.wav
+2026-12-06 07:02:36,000 INFO    Input: 36.508 s, 8000 Hz, 2 channel(s)
+2026-12-06 07:02:36,001 INFO    Stage noise_reduction        source=original ...
+2026-12-06 07:02:36,001 INFO    Loading model for stage 'noise_reduction' ...
+2026-12-06 07:02:44,013 INFO    Model for stage 'noise_reduction' loaded.
+2026-12-06 07:02:53,246 INFO    Stage noise_reduction        success (17.24 s)
+2026-12-06 07:02:53,251 INFO    Stage vad                    source=enhanced ...
+2026-12-06 07:02:53,251 INFO    Loading model for stage 'vad' ...
+2026-12-06 07:02:57,853 INFO    Model for stage 'vad' loaded.
+2026-12-06 07:02:59,798 INFO    Stage vad                    success (6.55 s)
+2026-12-06 07:02:59,813 INFO    Stage transcription          source=enhanced ...
+2026-12-06 07:02:59,814 INFO    Loading model for stage 'transcription' ...
+2026-12-06 07:03:14,713 ERROR   Stage transcription FAILED: ModelLoadError: Failed to load model weights from <project>\models\whisper:
+2026-12-06 07:03:14,717 DEBUG   Traceback for stage transcription:
+Traceback (most recent call last):
+  File "D:\member1\member1_audio_ml\models\whisper_loader.py", line 494, in _load_model
+    model = WhisperForConditionalGeneration.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\venv\Lib\site-packages\transformers\modeling_utils.py", line 4490, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\venv\Lib\site-packages\transformers\modeling_utils.py", line 4625, in _load_pretrained_model
+    file_pointer = safe_open(file, framework="pt", device=device, backend=backend)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: The paging file is too small for this operation to complete. (os error 1455)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\member1\member1_audio_ml\pipeline\audio_pipeline.py", line 277, in _run_stage
+    data = fn()
+           ^^^^
+  File "D:\member1\member1_audio_ml\pipeline\audio_pipeline.py", line 239, in <lambda>
+    res = self._run_stage(stage, source, timing, run_dir, audio_path, lambda: fn(path))
+                                                                              ^^^^^^^^
+  File "D:\member1\member1_audio_ml\pipeline\audio_pipeline.py", line 304, in _transcribe
+    return self._adapters[S.TRANSCRIPTION].run(path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\pipeline\adapters.py", line 116, in run
+    self.load()
+  File "D:\member1\member1_audio_ml\pipeline\adapters.py", line 56, in load
+    self._model = self._create()
+                  ^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\pipeline\adapters.py", line 113, in _create
+    return get_whisper_service()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\models\whisper_loader.py", line 660, in get_whisper_service
+    _service = WhisperService(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\models\whisper_loader.py", line 457, in __init__
+    self.processor, self.model = self._load_model()
+                                 ^^^^^^^^^^^^^^^^^^
+  File "D:\member1\member1_audio_ml\models\whisper_loader.py", line 507, in _load_model
+    raise ModelLoadError(f"Failed to load model weights from {self.model_dir}:\n  {msg}{hint}") from exc
+models.whisper_loader.ModelLoadError: Failed to load model weights from D:\member1\member1_audio_ml\models\whisper:
+  The paging file is too small for this operation to complete. (os error 1455)
+
+2026-12-06 07:03:14,751 INFO    Stage diarization            source=original ...
+2026-12-06 07:03:14,751 INFO    Loading model for stage 'diarization' ...
+2026-12-06 07:03:33,327 INFO    Model for stage 'diarization' loaded.
