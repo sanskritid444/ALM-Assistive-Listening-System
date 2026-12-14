@@ -1,0 +1,10 @@
+# Member 1 fine-tuned Whisper transcription. Install with Python 3.11:
+#   python -m pip install -r requirements.txt -r requirements-audio.txt
+torch>=2.1
+transformers>=4.40
+safetensors>=0.4
+numpy>=1.24
+soundfile>=0.12
+librosa>=0.10
+soxr>=0.3
+silero-vad==6.3

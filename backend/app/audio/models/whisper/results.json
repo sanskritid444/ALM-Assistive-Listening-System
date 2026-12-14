@@ -1,0 +1,40 @@
+{
+  "dataset": "pengyizhou/accented_english",
+  "accent": "INDIAN",
+  "model": "openai/whisper-small",
+  "splits": {
+    "train": {
+      "utterances": 12884
+    },
+    "valid": {
+      "utterances": 69
+    },
+    "test": {
+      "utterances": 2121
+    }
+  },
+  "baseline_test": {
+    "wer_raw": 30.00418760469012,
+    "wer_norm": 8.548880257829932,
+    "cer_raw": 11.513924567462276,
+    "cer_norm": 6.295615781146329
+  },
+  "finetuned_test": {
+    "wer_raw": 3.9740368509212733,
+    "wer_norm": 3.7310966035864803,
+    "cer_raw": 1.4460454908899134,
+    "cer_norm": 1.3856989741234114
+  },
+  "finetuned_valid": {
+    "wer_raw": 4.971590909090909,
+    "wer_norm": 5.077574047954866,
+    "cer_raw": 1.9994287346472437,
+    "cer_norm": 1.9994287346472437
+  },
+  "config": {
+    "epochs": 3,
+    "lr": 1e-05,
+    "effective_bs": 16,
+    "case_mode": "keep"
+  }
+}

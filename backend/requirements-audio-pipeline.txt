@@ -1,0 +1,17 @@
+# Member 1 audio analysis modules. Install into the backend environment only
+# after checking platform compatibility; TensorFlow and PyTorch share a process.
+# Her reference environment used Python 3.11, TensorFlow 2.15.1, TensorFlow Hub
+# 0.15.0, DeepFilterNet 0.5.6, silero-vad 6.3, and pyannote.audio 3.4.0.
+# Keep the build/test helpers compatible with DeepFilterNet's packaging<24 constraint.
+# TorchAudio 2.11 uses the stable ABI and supports torch 2.11 and later.
+torchaudio>=2.11
+numpy>=1.24,<2
+setuptools<81
+packaging>=23,<24
+wheel<0.48
+pytest>=8,<9
+tensorflow==2.15.1
+tensorflow-hub==0.15.0
+DeepFilterNet==0.5.6
+silero-vad==6.3
+pyannote.audio==3.4.0

@@ -1,0 +1,7 @@
+{
+  "max_frames": 40,
+  "feature_dim": 146,
+  "num_classes": 50,
+  "confidence_threshold": 0.6,
+  "note": "Input shape is (1, 40, 146). Feature layout: 0-13 pose, 14-17 wrist rel, 18-80 Left hand, 81-143 Right hand, 144-145 flags."
+}
