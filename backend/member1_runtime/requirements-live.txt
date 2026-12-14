@@ -1,0 +1,1 @@
+sounddevice==0.5.1   # only for live microphone capture (PortAudio is bundled in the Windows wheel)

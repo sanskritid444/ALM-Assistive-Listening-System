@@ -1,0 +1,6 @@
+# Member 2 ISL runtime. Install on top of requirements.txt. Use Python 3.11 or 3.12.
+# gTTS is not needed at runtime (it was only used once to make MP3s).
+torch>=2.0.0
+numpy>=1.24.0,<2
+mediapipe==0.10.35
+opencv-contrib-python==4.11.0.86
